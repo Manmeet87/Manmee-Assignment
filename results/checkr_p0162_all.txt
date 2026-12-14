@@ -1,0 +1,11 @@
+Check 1 - realised reproduction number (fully susceptible mode)
+counts only people whose infector is the seed; target 15, tolerance 12-18
+
+board                       p  runs        R     sd          95% CI  result
+Aneurin Bevan           0.162  1000    13.86   5.84   13.49 - 14.22  inside 12-18
+Betsi Cadwaladr         0.162  1000    14.02   5.85   13.65 - 14.38  inside 12-18
+Cardiff and Vale        0.162  1000    14.93   6.04   14.56 - 15.31  inside 12-18
+Cwm Taf Morgannwg       0.162  1000    14.32   5.99   13.95 - 14.69  inside 12-18
+Hywel Dda               0.162  1000    13.51   5.85   13.14 - 13.87  inside 12-18
+Powys Teaching          0.162  1000    13.28   5.85   12.92 - 13.64  inside 12-18
+Swansea Bay             0.162  1000    14.06   5.69   13.70 - 14.41  inside 12-18

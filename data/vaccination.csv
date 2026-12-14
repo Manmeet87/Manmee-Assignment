@@ -1,0 +1,64 @@
+health_board,age_band,none,one_dose,two_dose,natural
+Aneurin Bevan UHB,0-1y,100.0,0.0,0.0,0.0
+Aneurin Bevan UHB,2-4y,8.9,91.1,0.0,0.0
+Aneurin Bevan UHB,5-15y,5.0,7.1,87.9,0.0
+Aneurin Bevan UHB,16-24y,5.8,2.4,91.8,0.0
+Aneurin Bevan UHB,25-29y,15.0,10.0,75.0,0.0
+Aneurin Bevan UHB,30-44y,0.0,0.0,0.0,100.0
+Aneurin Bevan UHB,45-56y,0.0,0.0,0.0,100.0
+Aneurin Bevan UHB,57-64y,0.0,0.0,0.0,100.0
+Aneurin Bevan UHB,65+y,0.0,0.0,0.0,100.0
+Betsi Cadwaladr UHB,0-1y,100.0,0.0,0.0,0.0
+Betsi Cadwaladr UHB,2-4y,7.0,93.0,0.0,0.0
+Betsi Cadwaladr UHB,5-15y,5.1,5.6,89.3,0.0
+Betsi Cadwaladr UHB,16-24y,3.8,1.6,94.6,0.0
+Betsi Cadwaladr UHB,25-29y,15.0,10.0,75.0,0.0
+Betsi Cadwaladr UHB,30-44y,0.0,0.0,0.0,100.0
+Betsi Cadwaladr UHB,45-56y,0.0,0.0,0.0,100.0
+Betsi Cadwaladr UHB,57-64y,0.0,0.0,0.0,100.0
+Betsi Cadwaladr UHB,65+y,0.0,0.0,0.0,100.0
+Cardiff and Vale UHB,0-1y,100.0,0.0,0.0,0.0
+Cardiff and Vale UHB,2-4y,10.3,89.7,0.0,0.0
+Cardiff and Vale UHB,5-15y,6.8,6.1,87.1,0.0
+Cardiff and Vale UHB,16-24y,5.6,3.7,90.7,0.0
+Cardiff and Vale UHB,25-29y,15.0,10.0,75.0,0.0
+Cardiff and Vale UHB,30-44y,0.0,0.0,0.0,100.0
+Cardiff and Vale UHB,45-56y,0.0,0.0,0.0,100.0
+Cardiff and Vale UHB,57-64y,0.0,0.0,0.0,100.0
+Cardiff and Vale UHB,65+y,0.0,0.0,0.0,100.0
+Cwm Taf Morgannwg UHB,0-1y,100.0,0.0,0.0,0.0
+Cwm Taf Morgannwg UHB,2-4y,5.5,94.5,0.0,0.0
+Cwm Taf Morgannwg UHB,5-15y,3.2,5.9,90.9,0.0
+Cwm Taf Morgannwg UHB,16-24y,2.8,2.4,94.8,0.0
+Cwm Taf Morgannwg UHB,25-29y,15.0,10.0,75.0,0.0
+Cwm Taf Morgannwg UHB,30-44y,0.0,0.0,0.0,100.0
+Cwm Taf Morgannwg UHB,45-56y,0.0,0.0,0.0,100.0
+Cwm Taf Morgannwg UHB,57-64y,0.0,0.0,0.0,100.0
+Cwm Taf Morgannwg UHB,65+y,0.0,0.0,0.0,100.0
+Hywel Dda UHB,0-1y,100.0,0.0,0.0,0.0
+Hywel Dda UHB,2-4y,10.2,89.8,0.0,0.0
+Hywel Dda UHB,5-15y,5.2,6.4,88.4,0.0
+Hywel Dda UHB,16-24y,4.3,0.8,94.9,0.0
+Hywel Dda UHB,25-29y,15.0,10.0,75.0,0.0
+Hywel Dda UHB,30-44y,0.0,0.0,0.0,100.0
+Hywel Dda UHB,45-56y,0.0,0.0,0.0,100.0
+Hywel Dda UHB,57-64y,0.0,0.0,0.0,100.0
+Hywel Dda UHB,65+y,0.0,0.0,0.0,100.0
+Powys Teaching UHB,0-1y,100.0,0.0,0.0,0.0
+Powys Teaching UHB,2-4y,7.4,92.6,0.0,0.0
+Powys Teaching UHB,5-15y,4.7,3.7,91.6,0.0
+Powys Teaching UHB,16-24y,6.9,2.8,90.3,0.0
+Powys Teaching UHB,25-29y,15.0,10.0,75.0,0.0
+Powys Teaching UHB,30-44y,0.0,0.0,0.0,100.0
+Powys Teaching UHB,45-56y,0.0,0.0,0.0,100.0
+Powys Teaching UHB,57-64y,0.0,0.0,0.0,100.0
+Powys Teaching UHB,65+y,0.0,0.0,0.0,100.0
+Swansea Bay UHB,0-1y,100.0,0.0,0.0,0.0
+Swansea Bay UHB,2-4y,7.2,92.8,0.0,0.0
+Swansea Bay UHB,5-15y,3.0,4.9,92.1,0.0
+Swansea Bay UHB,16-24y,2.7,1.9,95.4,0.0
+Swansea Bay UHB,25-29y,15.0,10.0,75.0,0.0
+Swansea Bay UHB,30-44y,0.0,0.0,0.0,100.0
+Swansea Bay UHB,45-56y,0.0,0.0,0.0,100.0
+Swansea Bay UHB,57-64y,0.0,0.0,0.0,100.0
+Swansea Bay UHB,65+y,0.0,0.0,0.0,100.0

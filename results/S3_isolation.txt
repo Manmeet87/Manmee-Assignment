@@ -1,0 +1,27 @@
+Measles outbreak simulation - CMP7001 PRAC1
+N=100 runs per board, base seed 2026, p=0.162, effectiveness set A (Perry)
+case isolation on, catch-up off, fully susceptible off, threads 2
+outbreak = attack rate >= 5% of susceptibles at start; cap = 365 days
+
+health board              S(0)  P(ob)        95% CI     mean   median       sd    min     max  pkday   cap detect    AR
+Aneurin Bevan            50613  0.000  0.000-0.037      4.0      2.0      7.4      1      52    0.0  0.00    2.4 0.000
+Betsi Cadwaladr          52534  0.000  0.000-0.037      2.8      1.0      3.9      1      34    0.0  0.00    1.7 0.000
+Cardiff and Vale         46740  0.000  0.000-0.037      5.7      2.0     13.1      1      88    0.0  0.00    3.6 0.000
+Cwm Taf Morgannwg        34234  0.000  0.000-0.037      3.4      2.0      4.7      1      36    0.0  0.00    2.2 0.000
+Hywel Dda                28510  0.000  0.000-0.037      4.7      2.0      8.1      1      45    0.0  0.00    2.6 0.000
+Powys Teaching            9502  0.000  0.000-0.037      4.8      1.0      7.7      1      54    0.0  0.00    3.0 0.001
+Swansea Bay              29381  0.000  0.000-0.037      3.1      2.0      3.8      1      21    0.0  0.00    1.9 0.000
+
+S(0) mean susceptibles at start; P(ob) proportion of runs that were outbreaks (Wilson 95% CI);
+mean/median/sd/min/max of total cases; pkday median peak day; cap proportion of runs at 365 days;
+detect mean detected cases; AR mean attack rate.
+
+Share of cases by age band (pooled over all runs):
+health board             0-1y   2-4y  5-15y 16-24y 25-29y 30-44y 45-56y 57-64y   65+y
+Aneurin Bevan           24.4%   5.0%  10.7%  10.0%  13.4%  20.9%  14.4%   0.7%   0.5%
+Betsi Cadwaladr         24.2%   3.2%  11.2%   6.1%  11.9%  24.5%  14.4%   2.9%   1.4%
+Cardiff and Vale        22.5%   6.1%  12.3%  10.4%  12.6%  23.9%  11.1%   0.5%   0.7%
+Cwm Taf Morgannwg       26.7%   2.9%   5.8%   3.8%  17.2%  28.5%  13.1%   0.6%   1.5%
+Hywel Dda               23.2%   6.0%  12.0%   4.5%  11.4%  27.9%  11.8%   1.9%   1.3%
+Powys Teaching          24.4%   6.2%  10.6%  10.4%  12.6%  21.1%  12.2%   1.0%   1.4%
+Swansea Bay             31.5%   5.7%   5.4%   5.4%  11.8%  24.2%  14.6%   0.0%   1.3%

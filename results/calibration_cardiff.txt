@@ -1,0 +1,14 @@
+Check 1 - realised reproduction number (fully susceptible mode)
+counts only people whose infector is the seed; target 15, tolerance 12-18
+
+board                       p  runs        R     sd          95% CI  result
+Cardiff and Vale        0.130  1000    11.94   5.05   11.62 - 12.25  OUTSIDE 12-18
+Cardiff and Vale        0.140  1000    12.88   5.35   12.54 - 13.21  inside 12-18
+Cardiff and Vale        0.150  1000    13.80   5.62   13.45 - 14.15  inside 12-18
+Cardiff and Vale        0.160  1000    14.75   5.97   14.38 - 15.12  inside 12-18
+Cardiff and Vale        0.170  1000    15.70   6.32   15.31 - 16.09  inside 12-18
+Cardiff and Vale        0.180  1000    16.62   6.54   16.21 - 17.02  inside 12-18
+Cardiff and Vale        0.190  1000    17.54   6.80   17.12 - 17.96  inside 12-18
+
+closest to 15 for Cardiff and Vale UHB: p = 0.160 (R = 14.75)
+
